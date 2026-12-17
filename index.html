@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الدكتور | AL-DOCTOR MOBILE — متجر الأجهزة والآيفون</title>
+  <meta property="og:title" content="الدكتور | AL-DOCTOR MOBILE" />
+  <meta property="og:description" content="متجر الأجهزة والآيفون والكسر زيرو والإكسسوارات — مدينة السادات" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="storefrontRoot">
+    <!-- الهيدر الرئيسي -->
+    <header class="site-header" id="siteHeader">
+      <div class="header-top-utility">
+        <div class="brand-group" id="brandHomeBtn">
+          <div class="brand-mark" id="headerDoctorLogo">د</div>
+          <div>
+            <span class="brand-title">الدكتور | AL-DOCTOR MOBILE</span>
+            <span class="brand-sub">السادات</span>
+          </div>
+        </div>
+
+        <div class="header-utility-right">
+          <button type="button" class="icon-action-btn" id="openCompareBtn">
+            مقارنة الأجهزة
+          </button>
+          <button type="button" class="icon-action-btn" id="openFavPageBtn">
+            <span class="heart-glyph" id="favHeart">🤍</span>
+            <span>المفضلة</span>
+            <strong id="favCount">0</strong>
+          </button>
+          <button type="button" class="icon-action-btn" id="openLoginBtn">
+            دخول الإدارة
+          </button>
+        </div>
+      </div>
+
+      <div class="header-center-stack">
+        <nav class="top-nav" id="topNav" aria-label="أقسام المتجر"></nav>
+        <div class="tiktok-search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <input
+            type="search"
+            id="headerSearchInput"
+            placeholder="ابحث عن جهاز أو إكسسوار..."
+            aria-label="بحث"
+          />
+        </div>
+      </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container" id="mainContainer"></main>
+
+    <!-- الفوتر الثابت -->
+    <footer class="site-footer" id="siteFooter">
+      <div class="footer-inner" id="footerContent"></div>
+    </footer>
+  </div>
+
+  <!-- نافذة معاينة الفيديو -->
+  <div class="video-player-backdrop" id="videoPlayerModal" aria-hidden="true">
+    <div class="video-player-card">
+      <div class="video-player-head">
+        <strong id="videoModalTitle" class="video-player-title">معاينة الفيديو</strong>
+        <button type="button" class="close-btn" id="closeVideoModalBtn">✕</button>
+      </div>
+      <video id="videoModalEl" controls playsinline></video>
+    </div>
+  </div>
+
+  <!-- نافذة تسجيل الدخول للإدارة -->
+  <div class="modal-backdrop" id="loginModal" aria-hidden="true">
+    <div class="auth-modal-card">
+      <div class="auth-top">
+        <div>
+          <span class="auth-badge">AL-DOCTOR SECURITY</span>
+          <h3 class="auth-heading">بوابة الإدارة</h3>
+        </div>
+        <button type="button" class="close-btn" id="closeLoginBtn">✕</button>
+      </div>
+      <div id="authViewsMount"></div>
+    </div>
+  </div>
+
+  <div class="toast-bar" id="toastBar"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
